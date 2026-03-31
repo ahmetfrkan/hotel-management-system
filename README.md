@@ -18,10 +18,6 @@ It’s a standard **Layered Architecture** (Controller -> Service -> Repository)
 * **Session Handling:** Built a `HibernateUtils` singleton to manage the SessionFactory without making a mess.
 * **Error Handling:** Added some custom exceptions like `HotelNotFoundException` so the app doesn't just crash when something goes missing.
 
-###  How to run it
-1. Make sure you have a Postgres DB named `368_hibernateProject`.
-2. Check `hibernate.cfg.xml` and update your username/password.
-3. Run `HotelManagementSystem.java`.
 
 ###  My Focus
 I really wanted to understand how Hibernate manages sessions and how to properly map entities in a way that makes sense in a real DB.
